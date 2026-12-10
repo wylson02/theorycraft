@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <ItemGroup>
+    <ProjectReference Include="..\Theorycraft.Core\Theorycraft.Core.csproj" />
+    <ProjectReference Include="..\Theorycraft.Simulation\Theorycraft.Simulation.csproj" />
+    <ProjectReference Include="..\Theorycraft.Optimizer\Theorycraft.Optimizer.csproj" />
+  </ItemGroup>
+
+</Project>

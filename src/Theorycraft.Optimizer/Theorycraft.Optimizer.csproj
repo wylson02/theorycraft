@@ -1,0 +1,8 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\Theorycraft.Core\Theorycraft.Core.csproj" />
+    <ProjectReference Include="..\Theorycraft.Simulation\Theorycraft.Simulation.csproj" />
+  </ItemGroup>
+
+</Project>
