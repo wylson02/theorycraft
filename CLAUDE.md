@@ -6,15 +6,20 @@ Moteur de theorycraft League of Legends.
 
 - C# / .NET 10, solution `Theorycraft.sln` (format `.sln`, pas `.slnx`).
 - Tests : xUnit (un projet `tests/Theorycraft.<X>.Tests` par projet `src/Theorycraft.<X>`).
-- Base de données : PostgreSQL 17 (via `docker-compose.yml`), accès via EF Core.
-- `Directory.Build.props` : `net10.0`, nullable, `TreatWarningsAsErrors` — le build doit rester sans warning.
+- Base de données : PostgreSQL 17 (via `docker-compose.yml`), accès via EF Core
+  (packages EF/Npgsql en 10.x — les 11.x ciblent net11).
+- Connexion construite depuis les variables `POSTGRES_*` (`PostgresConnection`), `.env` chargé en local.
+- Migrations dans `src/Theorycraft.Data/Migrations`, appliquées **à la main** (`dotnet tool run dotnet-ef database update`).
+- `Directory.Build.props` : `net10.0`, nullable, `TreatWarningsAsErrors` et
+  `MSBuildTreatWarningsAsErrors` — le build doit rester sans warning.
 
 ## Dépendances entre projets
 
 - Simulation → Core
 - Optimizer → Core, Simulation
-- Ingestion → Core
-- Api → Core, Simulation, Optimizer
+- Ingestion → Core, Data
+- Api → Core, Simulation, Optimizer, Data
+- **Core ne référence jamais Data** (le domaine reste indépendant de la persistance).
 
 ## Règles
 

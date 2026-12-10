@@ -4,6 +4,7 @@
     <ProjectReference Include="..\Theorycraft.Core\Theorycraft.Core.csproj" />
     <ProjectReference Include="..\Theorycraft.Simulation\Theorycraft.Simulation.csproj" />
     <ProjectReference Include="..\Theorycraft.Optimizer\Theorycraft.Optimizer.csproj" />
+    <ProjectReference Include="..\Theorycraft.Data\Theorycraft.Data.csproj" />
   </ItemGroup>
 
 </Project>
