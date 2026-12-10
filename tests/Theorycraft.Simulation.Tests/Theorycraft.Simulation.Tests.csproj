@@ -1,4 +1,4 @@
-﻿<Project Sdk="Microsoft.NET.Sdk">
+<Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
     <IsPackable>false</IsPackable>
@@ -13,6 +13,12 @@
 
   <ItemGroup>
     <Using Include="Xunit" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Same real game data as the Core tests: CommunityDragon 16.24 Ezreal bin and the corrections file. -->
+    <None Include="..\Theorycraft.Core.Tests\Fixtures\CommunityDragon\ezreal.16.24.bin.json" Link="Fixtures\ezreal.16.24.bin.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\..\data\corrections\champion-stats.json" Link="Fixtures\champion-stats.json" CopyToOutputDirectory="PreserveNewest" />
   </ItemGroup>
 
   <ItemGroup>
