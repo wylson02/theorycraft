@@ -2,6 +2,8 @@ using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Logging.Abstractions;
 using Theorycraft.Data;
 using Theorycraft.Data.Entities;
+using Microsoft.Extensions.Options;
+using Theorycraft.Ingestion.CommunityDragon;
 using Theorycraft.Ingestion.DataDragon;
 using Theorycraft.Ingestion.Tests.Fakes;
 
@@ -30,6 +32,8 @@ public sealed class PatchIngestionServiceTests : IDisposable
     private PatchIngestionService CreateService() => new(
         _db,
         new DataDragonClient(_handler.CreateClient()),
+        new CommunityDragonClient(_handler.CreateClient()),
+        Options.Create(new IngestionOptions()),
         new FixedTimeProvider(Now),
         NullLogger<PatchIngestionService>.Instance);
 

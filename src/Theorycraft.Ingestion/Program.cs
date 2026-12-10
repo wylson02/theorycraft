@@ -1,5 +1,6 @@
 using Theorycraft.Data;
 using Theorycraft.Ingestion;
+using Theorycraft.Ingestion.CommunityDragon;
 using Theorycraft.Ingestion.DataDragon;
 
 DotEnv.LoadIfPresent();
@@ -24,6 +25,14 @@ builder.Services
         resilience.TotalRequestTimeout.Timeout = TimeSpan.FromMinutes(3);
         resilience.CircuitBreaker.SamplingDuration = TimeSpan.FromMinutes(2);
     });
+
+builder.Services
+    .AddHttpClient<CommunityDragonClient>(client =>
+    {
+        client.BaseAddress = CommunityDragonClient.DefaultBaseAddress;
+        client.Timeout = TimeSpan.FromMinutes(2);
+    })
+    .AddStandardResilienceHandler();
 
 builder.Services.AddScoped<PatchIngestionService>();
 builder.Services.AddHostedService<Worker>();
