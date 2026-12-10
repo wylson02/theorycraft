@@ -1,0 +1,446 @@
+{
+    "type": "item",
+    "version": "16.24.1",
+    "data": {
+        "1055": {
+            "name": "Doran's Blade",
+            "description": "<mainText><stats><attention>10</attention> Attack Damage<br><attention>80</attention> Health<br><attention>2.5%</attention> Omnivamp</stats><br><br></mainText>",
+            "colloq": ";dblade",
+            "plaintext": "Good starting item for attackers",
+            "image": {
+                "full": "1055.png",
+                "sprite": "item0.png",
+                "group": "item",
+                "x": 96,
+                "y": 96,
+                "w": 48,
+                "h": 48
+            },
+            "gold": {
+                "base": 450,
+                "purchasable": true,
+                "total": 450,
+                "sell": 180
+            },
+            "tags": [
+                "Health",
+                "Damage",
+                "LifeSteal",
+                "SpellVamp",
+                "Lane"
+            ],
+            "maps": {
+                "11": true,
+                "12": true,
+                "22": false,
+                "30": false,
+                "453": true
+            },
+            "stats": {
+                "FlatHPPoolMod": 80,
+                "FlatPhysicalDamageMod": 10
+            }
+        },
+        "2421": {
+            "name": "Shattered Armguard",
+            "description": "<mainText><stats><attention>40</attention> Ability Power<br><attention>25</attention> Armor</stats><br><br><passive>Shattered Time</passive><br>Armguard is broken, but can still be upgraded.<br><br><rules>After breaking one Armguard, the shopkeeper will only sell you <rarityGeneric>Shattered Armguard.</rarityGeneric></rules><br><br></mainText>",
+            "colloq": ";",
+            "plaintext": "Upgrades to stopwatch",
+            "from": [
+                "1052",
+                "1029",
+                "1052"
+            ],
+            "hideFromAll": true,
+            "into": [
+                "3157"
+            ],
+            "image": {
+                "full": "2421.png",
+                "sprite": "item2.png",
+                "group": "item",
+                "x": 384,
+                "y": 432,
+                "w": 48,
+                "h": 48
+            },
+            "gold": {
+                "base": 500,
+                "purchasable": true,
+                "total": 1600,
+                "sell": 640
+            },
+            "tags": [],
+            "maps": {
+                "11": true,
+                "12": true,
+                "22": false,
+                "30": false,
+                "453": true
+            },
+            "stats": {
+                "FlatMagicDamageMod": 40,
+                "FlatArmorMod": 25
+            },
+            "depth": 2
+        },
+        "3006": {
+            "name": "Berserker's Greaves",
+            "description": "<mainText><stats><attention>30%</attention> Attack Speed<br><attention>45</attention> Move Speed</stats><br><br></mainText>",
+            "colloq": ";",
+            "plaintext": "Enhances Move Speed and Attack Speed",
+            "from": [
+                "1001",
+                "1042",
+                "1042"
+            ],
+            "into": [
+                "3172"
+            ],
+            "image": {
+                "full": "3006.png",
+                "sprite": "item3.png",
+                "group": "item",
+                "x": 0,
+                "y": 96,
+                "w": 48,
+                "h": 48
+            },
+            "gold": {
+                "base": 300,
+                "purchasable": true,
+                "total": 1100,
+                "sell": 770
+            },
+            "tags": [
+                "AttackSpeed",
+                "Boots"
+            ],
+            "maps": {
+                "11": true,
+                "12": true,
+                "22": false,
+                "30": false,
+                "453": true
+            },
+            "stats": {
+                "FlatMovementSpeedMod": 45,
+                "PercentAttackSpeedMod": 0.3
+            },
+            "depth": 2
+        },
+        "3031": {
+            "name": "Infinity Edge",
+            "description": "<mainText><stats><attention>75</attention> Attack Damage<br><attention>25%</attention> Critical Strike Chance<br><attention>30%</attention> Critical Strike Damage</stats><br><br></mainText>",
+            "colloq": ";ie",
+            "plaintext": "Massively enhances critical strikes",
+            "from": [
+                "1038",
+                "1037",
+                "1018"
+            ],
+            "image": {
+                "full": "3031.png",
+                "sprite": "item3.png",
+                "group": "item",
+                "x": 48,
+                "y": 144,
+                "w": 48,
+                "h": 48
+            },
+            "gold": {
+                "base": 725,
+                "purchasable": true,
+                "total": 3500,
+                "sell": 2450
+            },
+            "tags": [
+                "CriticalStrike",
+                "Damage"
+            ],
+            "maps": {
+                "11": true,
+                "12": true,
+                "22": false,
+                "30": false,
+                "453": true
+            },
+            "stats": {
+                "FlatCritChanceMod": 0.25,
+                "FlatPhysicalDamageMod": 75
+            },
+            "depth": 2
+        },
+        "3042": {
+            "name": "Muramana",
+            "description": "<mainText><stats><attention>35</attention> Attack Damage<br><attention>1000</attention> Mana<br><attention>15</attention> Ability Haste</stats><br><br><passive>Awe</passive><br>Gain <scaleAD>2% max Mana as bonus Attack Damage</scaleAD>.<br><br><passive>Shock</passive><br>Attacks against champions deal <physicalDamage>1.2% max Mana as bonus physical damage</physicalDamage> <OnHit>On-Hit</OnHit>. <br>Damaging Abilities against champions deal <physicalDamage>3% - 4% max Mana as bonus physical damage</physicalDamage>.</mainText>",
+            "colloq": "",
+            "plaintext": "",
+            "specialRecipe": 3004,
+            "inStore": false,
+            "image": {
+                "full": "3042.png",
+                "sprite": "item3.png",
+                "group": "item",
+                "x": 432,
+                "y": 144,
+                "w": 48,
+                "h": 48
+            },
+            "gold": {
+                "base": 2900,
+                "purchasable": false,
+                "total": 2900,
+                "sell": 2030
+            },
+            "tags": [
+                "Damage",
+                "Mana",
+                "CooldownReduction",
+                "OnHit",
+                "ArmorPenetration"
+            ],
+            "maps": {
+                "11": true,
+                "12": true,
+                "22": false,
+                "30": false,
+                "453": true
+            },
+            "stats": {
+                "FlatMPPoolMod": 1000,
+                "FlatPhysicalDamageMod": 35
+            }
+        },
+        "3340": {
+            "name": "Stealth Ward",
+            "description": "<mainText><stats></stats><br><br><active>Active</active> (<scaleLevel>210 - 90</scaleLevel>s, max 2 charges)<br>Places an <keyword>Invisible</keyword> Stealth Ward that grants vision for <scaleLevel>90-120</scaleLevel> seconds.</mainText>",
+            "colloq": "yellow; totem; trinket",
+            "plaintext": "Periodically place a Stealth Ward",
+            "image": {
+                "full": "3340.png",
+                "sprite": "item4.png",
+                "group": "item",
+                "x": 240,
+                "y": 240,
+                "w": 48,
+                "h": 48
+            },
+            "gold": {
+                "base": 0,
+                "purchasable": true,
+                "total": 0,
+                "sell": 0
+            },
+            "tags": [
+                "Active",
+                "Jungle",
+                "Lane",
+                "Trinket",
+                "Vision"
+            ],
+            "maps": {
+                "11": true,
+                "12": false,
+                "22": false,
+                "30": false,
+                "453": true
+            },
+            "stats": {},
+            "effect": {
+                "Effect1Amount": "90",
+                "Effect2Amount": "0",
+                "Effect3Amount": "120",
+                "Effect4Amount": "0",
+                "Effect5Amount": "2",
+                "Effect6Amount": "9",
+                "Effect7Amount": "30",
+                "Effect8Amount": "120"
+            }
+        },
+        "3599": {
+            "name": "Kalista's Black Spear",
+            "description": "<mainText><stats></stats><br><br><active>Active - Consume:</active> Bind with an ally for the remainder of the game, becoming Oathsworn Allies. Oathsworn empowers you both while near one another.</mainText>",
+            "colloq": ";spear",
+            "plaintext": "Kalista's spear that binds an Oathsworn Ally.",
+            "requiredChampion": "Kalista",
+            "image": {
+                "full": "3599.png",
+                "sprite": "item4.png",
+                "group": "item",
+                "x": 336,
+                "y": 288,
+                "w": 48,
+                "h": 48
+            },
+            "gold": {
+                "base": 0,
+                "purchasable": true,
+                "total": 0,
+                "sell": 0
+            },
+            "tags": [
+                "Consumable"
+            ],
+            "maps": {
+                "11": true,
+                "12": true,
+                "22": false,
+                "30": true,
+                "453": true
+            },
+            "stats": {}
+        },
+        "3600": {
+            "name": "Kalista's Black Spear",
+            "description": "<mainText><stats></stats><br><br><active>Active - Consume:</active> Bind with an ally for the remainder of the game, becoming Oathsworn Allies. Oathsworn empowers you both while near one another.<br><br><rules>Required to use <attention>Kalista's</attention> Ultimate Ability.</rules></mainText>",
+            "colloq": ";spear",
+            "plaintext": "Kalista's spear that binds an Oathsworn Ally.",
+            "requiredChampion": "Sylas",
+            "image": {
+                "full": "3600.png",
+                "sprite": "item4.png",
+                "group": "item",
+                "x": 384,
+                "y": 288,
+                "w": 48,
+                "h": 48
+            },
+            "gold": {
+                "base": 0,
+                "purchasable": true,
+                "total": 0,
+                "sell": 0
+            },
+            "tags": [
+                "Consumable"
+            ],
+            "maps": {
+                "11": true,
+                "12": true,
+                "22": false,
+                "30": true,
+                "453": true
+            },
+            "stats": {}
+        },
+        "223031": {
+            "name": "Infinity Edge",
+            "description": "<mainText><stats><attention>75</attention> Attack Damage<br><attention>25%</attention> Critical Strike Chance<br><attention>30%</attention> Critical Strike Damage</stats><br><br></mainText>",
+            "colloq": "",
+            "plaintext": "",
+            "image": {
+                "full": "223031.png",
+                "sprite": "item1.png",
+                "group": "item",
+                "x": 432,
+                "y": 288,
+                "w": 48,
+                "h": 48
+            },
+            "gold": {
+                "base": 2500,
+                "purchasable": true,
+                "total": 2500,
+                "sell": 1250
+            },
+            "tags": [
+                "CriticalStrike",
+                "Damage"
+            ],
+            "maps": {
+                "11": false,
+                "12": false,
+                "22": false,
+                "30": true,
+                "453": false
+            },
+            "stats": {
+                "FlatCritChanceMod": 0.25,
+                "FlatPhysicalDamageMod": 75
+            }
+        },
+        "323004": {
+            "name": "Manamune",
+            "description": "<mainText><stats><attention>35</attention> Attack Damage<br><attention>500</attention> Mana<br><attention>15</attention> Ability Haste</stats><br><br><passive>Awe</passive><br>Gain <scaleAD> bonus Attack Damage</scaleAD>.<br><br><passive>Manaflow</passive> (8s, max 4 charges)<br>Landing Attacks and Abilities grants <scaleMana>6.5 max Mana</scaleMana> (doubled vs. champions).<br>Transforms into <rarityLegendary>Muramana</rarityLegendary> at <scaleMana>360 max Mana</scaleMana>.</mainText>",
+            "colloq": "",
+            "plaintext": "",
+            "from": [
+                "323070",
+                "3133",
+                "1036"
+            ],
+            "image": {
+                "full": "323004.png",
+                "sprite": "item4.png",
+                "group": "item",
+                "x": 96,
+                "y": 144,
+                "w": 48,
+                "h": 48
+            },
+            "gold": {
+                "base": 1100,
+                "purchasable": true,
+                "total": 2900,
+                "sell": 2030
+            },
+            "tags": [
+                "Damage",
+                "Mana",
+                "CooldownReduction",
+                "OnHit",
+                "AbilityHaste"
+            ],
+            "maps": {
+                "11": true,
+                "12": false,
+                "22": false,
+                "30": false,
+                "453": false
+            },
+            "stats": {
+                "FlatMPPoolMod": 500,
+                "FlatPhysicalDamageMod": 35
+            },
+            "depth": 3
+        },
+        "663039": {
+            "name": "Atma's Reckoning",
+            "description": "<mainText><stats><attention>500</attention> Health<br><attention>20%</attention> Critical Strike Chance</stats><br><br><passive>Big Hands</passive><br>Gain 0-30% Critical Strike Chance, scaling with your <scaleHealth>bonus Health</scaleHealth>.</mainText>",
+            "colloq": "",
+            "plaintext": "",
+            "image": {
+                "full": "663039.png",
+                "sprite": "item5.png",
+                "group": "item",
+                "x": 384,
+                "y": 384,
+                "w": 48,
+                "h": 48
+            },
+            "gold": {
+                "base": 2500,
+                "purchasable": true,
+                "total": 2500,
+                "sell": 1250
+            },
+            "tags": [
+                "Health",
+                "CriticalStrike",
+                "Lane"
+            ],
+            "maps": {
+                "11": true,
+                "12": false,
+                "22": false,
+                "30": false,
+                "453": false
+            },
+            "stats": {
+                "FlatHPPoolMod": 500,
+                "FlatCritChanceMod": 0.2
+            }
+        }
+    }
+}
