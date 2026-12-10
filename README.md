@@ -42,6 +42,18 @@ stocke en base le JSON brut de `championFull.json` et `item.json`.
 Il tourne au démarrage puis toutes les 6 h (`Ingestion:Interval` dans
 `appsettings.json`). Si la version est déjà en base, rien n'est téléchargé.
 
+Pour les champions listés dans `Ingestion:CommunityDragonChampions` (Ezreal),
+il télécharge aussi leur bin [CommunityDragon](https://raw.communitydragon.org/)
+(stats lues par le client de jeu, source principale des stats). Les désaccords
+avec Data Dragon sont logués.
+
+### Corrections de données
+
+`data/corrections/champion-stats.json` corrige les stats fausses ou absentes
+des sources (ex. AD par niveau d'Ezreal à 0 dans Data Dragon). Chaque entrée
+porte une raison, une source et le patch de vérification ; le fichier est
+validé par les tests. Voir `docs/learning/02-data-corrections.md`.
+
 ```bash
 docker compose up -d
 dotnet tool run dotnet-ef database update --project src/Theorycraft.Data   # applique les migrations
@@ -76,6 +88,6 @@ dotnet tool run dotnet-ef migrations add <Nom> --project src/Theorycraft.Data --
 | `src/Theorycraft.Simulation` | Simulation de combat |
 | `src/Theorycraft.Optimizer` | Recherche de builds optimaux |
 | `src/Theorycraft.Data` | Persistance EF Core / PostgreSQL (patchs, fichiers Data Dragon bruts) |
-| `src/Theorycraft.Ingestion` | Worker d'import des données de jeu (Data Dragon) |
+| `src/Theorycraft.Ingestion` | Worker d'import des données de jeu (Data Dragon, CommunityDragon) |
 | `src/Theorycraft.Api` | API HTTP (minimal API) |
 | `tests/*` | Un projet xUnit par projet `src` |
