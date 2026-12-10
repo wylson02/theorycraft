@@ -30,8 +30,8 @@ Moteur de theorycraft League of Legends.
    d'environnement (`.env` local, non versionné ; `.env.example` comme modèle).
 3. **Chaque formule a un test avec une valeur connue** (valeur de référence
    vérifiable, ex. issue du jeu ou d'un calcul manuel documenté).
-4. **Proposer un plan avant toute modification de plus de 50 lignes**, et
-   attendre validation.
+4. **Plan de phase** : écrit en tête du fichier `docs/learning` de la phase,
+   sans attendre de validation. On enchaîne directement.
 5. **Une phase = une branche** : tests xUnit, build sans warning, doc
    `docs/learning`, push, PR, CI verte, merge, puis résumé de 5 lignes maximum.
 6. **S'arrêter et demander** quand il faut une clé API, des mesures en jeu

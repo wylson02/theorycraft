@@ -17,6 +17,8 @@
 
   <ItemGroup>
     <None Include="Fixtures\**\*.json" CopyToOutputDirectory="PreserveNewest" />
+    <!-- The real, versioned corrections file: validated by the tests (and so by the CI). -->
+    <None Include="..\..\data\corrections\*.json" Link="Fixtures\Corrections\%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
   </ItemGroup>
 
   <ItemGroup>

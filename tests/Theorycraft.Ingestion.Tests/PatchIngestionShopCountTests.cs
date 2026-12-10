@@ -3,6 +3,8 @@ using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Logging;
 using Theorycraft.Data;
 using Theorycraft.Data.Entities;
+using Microsoft.Extensions.Options;
+using Theorycraft.Ingestion.CommunityDragon;
 using Theorycraft.Ingestion.DataDragon;
 using Theorycraft.Ingestion.Tests.Fakes;
 
@@ -60,7 +62,9 @@ public sealed class PatchIngestionShopCountTests : IDisposable
     {
         _handler.Respond(ItemsPath, itemsJson);
         var service = new PatchIngestionService(
-            _db, new DataDragonClient(_handler.CreateClient()), TimeProvider.System, _logger);
+            _db, new DataDragonClient(_handler.CreateClient()),
+        new CommunityDragonClient(_handler.CreateClient()),
+        Options.Create(new IngestionOptions()), TimeProvider.System, _logger);
         return service.IngestLatestAsync();
     }
 

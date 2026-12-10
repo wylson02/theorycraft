@@ -1,0 +1,20 @@
+{
+    "corrections": [
+        {
+            "champion": "Ezreal",
+            "stat": "AttackDamagePerLevel",
+            "value": 3.75,
+            "verifiedOnPatch": "16.24.1",
+            "reason": "Data Dragon 16.24.1 gives 0 AD per level.",
+            "source": "https://wiki.leagueoflegends.com/en-us/Ezreal (and CommunityDragon 16.24 ezreal.bin.json: damagePerLevel 3.75)"
+        },
+        {
+            "champion": "Ezreal",
+            "stat": "AttackSpeedRatio",
+            "value": 0.625,
+            "verifiedOnPatch": "16.24.1",
+            "reason": "Data Dragon does not publish the attack speed ratio.",
+            "source": "https://wiki.leagueoflegends.com/en-us/Ezreal (AS ratio N/A = base AS 0.625; CommunityDragon 16.24: attackSpeedRatio 0.625)"
+        }
+    ]
+}
