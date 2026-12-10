@@ -23,16 +23,19 @@ Moteur de theorycraft League of Legends.
 
 ## Règles
 
-1. **Core, Simulation et Optimizer sont écrits par l'utilisateur.**
-   Pour `Theorycraft.Core`, `Theorycraft.Simulation` et `Theorycraft.Optimizer` :
-   expliquer, proposer des tests, relire — mais **ne pas générer leur code**
-   sauf demande explicite.
+1. **Claude écrit le code de tous les projets**, y compris Core, Simulation et
+   Optimizer. Chaque phase s'accompagne d'un fichier `docs/learning/NN-nom.md`
+   qui explique simplement les concepts et les choix (niveau entretien).
 2. **Jamais de clé API ni de secret dans le code.** Uniquement des variables
    d'environnement (`.env` local, non versionné ; `.env.example` comme modèle).
 3. **Chaque formule a un test avec une valeur connue** (valeur de référence
    vérifiable, ex. issue du jeu ou d'un calcul manuel documenté).
 4. **Proposer un plan avant toute modification de plus de 50 lignes**, et
    attendre validation.
+5. **Une phase = une branche** : tests xUnit, build sans warning, doc
+   `docs/learning`, push, PR, CI verte, merge, puis résumé de 5 lignes maximum.
+6. **S'arrêter et demander** quand il faut une clé API, des mesures en jeu
+   (outil d'entraînement), ou une décision non évidente qui change le résultat du moteur.
 
 ## Commandes
 
