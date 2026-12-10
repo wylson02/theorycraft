@@ -3,12 +3,16 @@ using System.Text.Json;
 namespace Theorycraft.Core.Champions;
 
 /// <summary>
-/// Base statistics of a champion at level 1 and their per-level growth,
-/// as published in Data Dragon's championFull.json ("stats" object).
+/// Base statistics of a champion at level 1 and their per-level growth.
+/// Units follow Data Dragon's championFull.json ("stats" object), whatever the source.
 /// </summary>
 /// <remarks>
-/// <see cref="AttackSpeedPerLevel"/> is a percentage (2.5 means +2.5% bonus AS per level),
-/// exactly as in Data Dragon. The attack speed ratio is not part of Data Dragon.
+/// <list type="bullet">
+/// <item><see cref="AttackSpeedPerLevel"/> is a percentage (2.5 means +2.5% bonus AS per level).</item>
+/// <item>Regeneration values are per 5 seconds.</item>
+/// <item><see cref="AttackSpeedRatio"/> is null when the source does not publish it (Data Dragon):
+/// it is not always equal to the base attack speed (Annie: 0.61 base, 0.625 ratio), so it is never guessed.</item>
+/// </list>
 /// </remarks>
 public sealed record ChampionBaseStats(
     double Health,
@@ -28,7 +32,8 @@ public sealed record ChampionBaseStats(
     double AttackSpeed,
     double AttackSpeedPerLevel,
     double AttackRange,
-    double MoveSpeed)
+    double MoveSpeed,
+    double? AttackSpeedRatio = null)
 {
     /// <summary>
     /// Reads the base stats of <paramref name="championId"/> from a championFull.json document.
