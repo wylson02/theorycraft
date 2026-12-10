@@ -1,0 +1,36 @@
+{
+    "data": {
+        "Ezreal": {
+            "id": "Ezreal",
+            "key": "81",
+            "name": "Ezreal",
+            "stats": {
+                "hp": 600,
+                "mp": 375,
+                "crit": 0,
+                "armor": 24,
+                "hpregen": 4,
+                "mpregen": 8.5,
+                "movespeed": 325,
+                "hpperlevel": 102,
+                "mpperlevel": 70,
+                "spellblock": 33,
+                "attackrange": 550,
+                "attackspeed": 0.625,
+                "attackdamage": 60,
+                "critperlevel": 0,
+                "armorperlevel": 4.2,
+                "hpregenperlevel": 0.65,
+                "mpregenperlevel": 1,
+                "spellblockperlevel": 1.1,
+                "attackspeedperlevel": 2.5,
+                "attackdamageperlevel": 0
+            },
+            "title": "the Prodigal Explorer",
+            "partype": "Mana"
+        }
+    },
+    "type": "champion",
+    "format": "full",
+    "version": "16.24.1"
+}
